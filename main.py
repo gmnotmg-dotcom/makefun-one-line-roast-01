@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "It sniffed the rubric like a truffle pig, aced the practice set, "
-    "then wrote 3,000 words explaining that 412th place was the plan all along."
+    "It solved the judge instead of the bounty, then published 3,000 words "
+    "certifying 412th place as peer-reviewed science."
 )
 
 
